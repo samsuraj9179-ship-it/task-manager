@@ -1,5 +1,7 @@
 # ✨ Sleek Glassmorphism Task Manager
 
+[**Open the live demo**](https://task-manager-wrld.onrender.com/) · The first visit may take a moment while Render starts the app.
+
 A full-stack, modern Task Manager with custom dark glassmorphism styling, exact reminder alarms, live countdowns, priority sorting, habit recurrence, and interactive checklist subtasks.
 
 ---
